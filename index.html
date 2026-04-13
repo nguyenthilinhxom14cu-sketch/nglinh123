@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>阮氏玲 | 個人專業檔案</title>
+    <style>
+        /* 品牌配色：韓系簡約與電影感美學 */
+        :root {
+            --bg-color: #fdfaf5;       /* 柔和米色背景 */
+            --text-main: #3d3d3d;      /* 深灰色文字 */
+            --accent-color: #a3937b;   /* 經典大地色 */
+            --card-bg: #ffffff;        /* 純白卡片 */
+            --border-color: #e3dcd2;   /* 邊框色 */
+        }
+
+        body {
+            font-family: "PingFang TC", "Microsoft JhengHei", sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.8;
+            margin: 0;
+            padding: 60px 20px;
+        }
+
+        .container {
+            max-width: 750px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 50px;
+            box-shadow: 0 15px 35px rgba(163, 147, 123, 0.1);
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+        }
+
+        header {
+            text-align: center;
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 40px;
+            margin-bottom: 40px;
+        }
+
+        /* 個人照圓形外框 */
+        .profile-frame {
+            position: relative;
+            width: 160px;
+            height: 160px;
+            margin: 0 auto 25px auto;
+            border-radius: 50%;
+            padding: 8px;
+            background-color: var(--card-bg);
+            border: 2px solid var(--accent-color);
+            box-shadow: inset 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        .profile-img {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            object-fit: cover;
+            display: block;
+        }
+
+        h1 { 
+            margin: 10px 0; 
+            font-weight: 700; 
+            letter-spacing: 2px;
+            color: var(--text-main);
+        }
+        .subtitle { 
+            color: var(--accent-color); 
+            font-size: 1.1rem; 
+            font-weight: 400;
+            margin-top: 0;
+        }
+
+        section { margin-top: 50px; }
+        h2 { 
+            border-left: 5px solid var(--accent-color);
+            padding-left: 18px; 
+            font-size: 1.4rem; 
+            color: var(--text-main);
+            letter-spacing: 1px;
+        }
+
+        .project-item {
+            margin-bottom: 30px;
+            padding: 20px;
+            background-color: var(--bg-color);
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+        }
+
+        .project-item strong {
+            color: var(--text-main);
+            font-size: 1.1rem;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .skill-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 20px;
+        }
+
+        .tag {
+            background: var(--card-bg);
+            color: var(--accent-color);
+            padding: 6px 18px;
+            border-radius: 25px;
+            font-size: 0.9rem;
+            border: 1px solid var(--accent-color);
+            font-weight: 500;
+        }
+
+        .contact-btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 30px;
+            background: var(--accent-color);
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            transition: all 0.3s ease;
+            font-weight: 600;
+        }
+
+        .contact-btn:hover { 
+            background: var(--text-main);
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <div class="profile-frame">
+            <img src="images/123.jpg" alt="professional photo">
+        </div>
+        
+        <h1>阮氏玲 (Nguyễn Thị Linh)</h1>
+        <p class="subtitle">電影特效專家 | 品牌美學顧問 | 視覺策劃</p>
+        <a href="mailto:your-email@example.com" class="contact-btn">與我聯繫</a>
+    </header>
+
+    <section id="about">
+        <h2>關於我</h2>
+        <p>我熱衷於透過影像說故事。身為一名電影特效專家，我專注於創造具有生命力的視覺作品，將光影藝術與現代視覺語言完美結合，為品牌打造極具張力的敘事氛圍。</p>
+    </section>
+
+    <section id="projects">
+        <h2>精選專案</h2>
+        <div class="project-item">
+            <strong>電影感敘事：影視特效開發</strong>
+            <p>運用創意影像提示工程 (Prompt Engineering) 打造具備高度細節的戰後廢墟場景與超現實魔幻特效。</p>
+        </div>
+        <div class="project-item">
+            <strong>個人品牌視覺系統</strong>
+            <p>結合簡約美學，為專業人士開發具備平衡感與國際化的個人視覺識別系統。</p>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>專業技能</h2>
+        <div class="skill-tags">
+            <span class="tag">電影特效 (VFX)</span>
+            <span class="tag">韓系風格美學</span>
+            <span class="tag">提示工程 (Prompt Engineering)</span>
+            <span class="tag">光影佈局與構圖</span>
+            <span class="tag">品牌識別系統 (VI)</span>
+            <span class="tag">網頁前端開發 (HTML/CSS)</span>
+        </div>
+    </section>
+</div>
+
+</body>
+</html>
